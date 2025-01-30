@@ -1,1 +1,1 @@
-Kochrezepte
+[[Kochrezepte|Kochrezepte]]
