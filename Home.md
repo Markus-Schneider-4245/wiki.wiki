@@ -1,2 +1,2 @@
 # Home
-* [Fruchtwähe](Fruchtwähe ‐ Wähenteig ‐ Kuchenteig)
+* [[Fruchtwähe ‐ Wähenteig ‐ Kuchenteig|Fruchtwähe]]
