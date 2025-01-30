@@ -1,2 +1,2 @@
 # Home
-* [[Fruchtwähe|Fruchtwähe ‐ Wähenteig ‐ Kuchenteig]]
+* [[Kochrezepte|Kochrezepte]]
