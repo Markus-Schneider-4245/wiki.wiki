@@ -1,1 +1,1 @@
-[[Fruchtwähe|]]
+[[Fruchtwähe|Fruchtwähe ‐ Wähenteig ‐ Kuchenteig]]
