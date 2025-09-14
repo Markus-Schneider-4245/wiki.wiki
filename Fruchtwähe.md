@@ -1,4 +1,4 @@
-Wähe für vier Personen auf einem Backblech von ca. 30 cm Ø. abc.
+Wähe für vier Personen auf einem Backblech von ca. 30 cm Ø.
 
 # Mürbeteig
 * 200 g Mehl (Empfehlung: Dinkelmehl)
